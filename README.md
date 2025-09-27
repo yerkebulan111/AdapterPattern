@@ -1,4 +1,4 @@
-# Adapter Pattern Assignment
+# Adapter Pattern 
 
 This project demonstrates the **Adapter Pattern** in Java using a PostgreSQL database.  
 The `PostgresUserAdapter` class adapts the `ResultSet` from PostgreSQL into a list of `User` objects without modifying existing code.
